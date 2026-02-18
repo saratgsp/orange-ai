@@ -1,0 +1,6 @@
+name = "orange-gen-ai"
+main = "src/index.js"
+compatibility_date = "2024-02-18"
+
+[ai]
+binding = "AI"
