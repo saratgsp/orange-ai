@@ -1,4 +1,4 @@
-name = "orange-gen-ai"
+name = "orange-ai"
 main = "src/index.js"
 compatibility_date = "2024-02-18"
 
